@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebTechBMI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2edc980672f5b335d77e4a175e1f0e8071d0447")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+15e8fa0322be9ae7c71cd0a789753ff5615124d3")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebTechBMI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebTechBMI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
